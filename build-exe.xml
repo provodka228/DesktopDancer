@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch4j>
+    <outfile>C:\Users\zahar\IdeaProjects\DesktopDancer\DesktopDancer.exe</outfile>
+    <jar>C:\Users\zahar\IdeaProjects\DesktopDancer\dist\DesktopDancer.jar</jar>
+    <dontWrapJar>false</dontWrapJar>
+    <headerType>gui</headerType>
+    <classPath>
+        <mainClass>DesktopDancer</mainClass>
+    </classPath>
+    <jre>
+        <minVersion>1.8.0</minVersion>
+        <jdkPreference>preferJre</jdkPreference>
+    </jre>
+</launch4j>

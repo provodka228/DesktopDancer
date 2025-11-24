@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="DesktopDancer:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/DesktopDancer_jar</output-path>
+    <root id="archive" name="DesktopDancer.jar">
+      <element id="module-output" name="DesktopDancer" />
+    </root>
+  </artifact>
+</component>
